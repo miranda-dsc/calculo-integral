@@ -1,0 +1,28 @@
+---
+title: "Parcial 3 — Aplicaciones de la integración"
+subtitle: "Semanas 12–16"
+---
+
+## Pregunta central
+
+¿Cómo podemos construir modelos matemáticos para medir cantidades geométricas y físicas que no podemos calcular directamente?
+
+## Objetivo
+
+Formular y resolver integrales que representen áreas, longitudes, superficies, volúmenes, trabajo, fuerzas y distribuciones de masa, justificando los modelos matemáticos y la interpretación física y geométrica de sus resultados.
+
+## Contenido
+
+| Semana | Tema |
+|---|---|
+| 12 | Áreas entre curvas y longitud de arco |
+| 13 | Superficies y volúmenes de revolución |
+| 14 | Aplicaciones físicas de la integración |
+| 15 | Momentos, centros de masa y centroides |
+| 16 | Evaluación del tercer parcial |
+
+## Bibliografía
+
+Stewart, Clegg y Watson. *Cálculo de una variable. Trascendentes tempranas*.
+
+Secciones 6.1–6.5 y 8.1–8.3.

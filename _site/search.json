@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Este curso es una invitación a explorar las matemáticas más allá de las fórmulas y los procedimientos.\nAprenderemos a comprender los fundamentos de la integración, seleccionar estrategias de resolución y aplicar nuestros conocimientos a problemas de ingeniería.\n\\[\n\\int_a^b f(x)\\,dx\n\\]\nA lo largo del semestre encontrarás lecturas, explicaciones, ejercicios y recursos adicionales para explorar a tu propio ritmo.\nProf. Miranda"
+  },
+  {
+    "objectID": "index.html#bienvenidos",
+    "href": "index.html#bienvenidos",
+    "title": "Cálculo Integral",
+    "section": "",
+    "text": "Este curso es una invitación a explorar las matemáticas más allá de las fórmulas y los procedimientos.\nAprenderemos a comprender los fundamentos de la integración, seleccionar estrategias de resolución y aplicar nuestros conocimientos a problemas de ingeniería.\n\\[\n\\int_a^b f(x)\\,dx\n\\]\nA lo largo del semestre encontrarás lecturas, explicaciones, ejercicios y recursos adicionales para explorar a tu propio ritmo.\nProf. Miranda"
+  }
+]

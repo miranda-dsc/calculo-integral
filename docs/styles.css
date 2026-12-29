@@ -1,0 +1,1243 @@
+/* ==================================================
+   CÁLCULO INTEGRAL
+   Prof. Miranda
+   ================================================== */
+
+
+/* 01. PALETA DE COLORES
+   ================================================== */
+
+:root {
+  --page-bg: #f8f9fb;
+  --surface: #f0f2f5;
+  --surface-hover: #e9edf1;
+
+  --text: #25282d;
+  --muted: #626872;
+  --border: #dce1e6;
+
+  --accent: #24344d;
+  --navbar-bg: #24344d;
+  --navbar-active: #43536c;
+  --sidebar-active: #e3e9f1;
+  --sidebar-active-text: #24344d;
+
+  --blue: #287bb7;
+  --green: #218477;
+  --pink: #bf4567;
+  --gold: #987021;
+  --purple: #795bb5;
+
+  --button-text: #ffffff;
+}
+
+
+/* 02. MODO OSCURO
+   ================================================== */
+
+body.quarto-dark {
+  --page-bg: #151719;
+  --surface: #202327;
+  --surface-hover: #292d32;
+
+  --text: #f1f3f5;
+  --muted: #b0b7bf;
+  --border: #393e45;
+
+  --accent: #a8bddb;
+  --navbar-bg: #1c293d;
+  --navbar-active: #43536c;
+  --sidebar-active: #303f55;
+  --sidebar-active-text: #c5d4e8;
+
+  --blue: #76bce9;
+  --green: #6fc6b4;
+  --pink: #ec8ea7;
+  --gold: #dfbd75;
+  --purple: #b8a3e8;
+
+  --button-text: #151719;
+}
+
+
+/* 03. ESTILOS GENERALES Y TIPOGRAFÍA
+   ================================================== */
+
+body {
+  background-color: var(--page-bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+  color: var(--text);
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+hr {
+  border-color: var(--border);
+  opacity: 1;
+}
+
+main a:not(.week-card) {
+  color: var(--accent);
+  text-underline-offset: 3px;
+}
+
+
+/* 04. BARRA SUPERIOR
+   ================================================== */
+
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  border-bottom: 1px solid var(--border);
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .quarto-color-scheme-toggle,
+.navbar #quarto-search,
+.navbar .navbar-toggler {
+  color: #ffffff !important;
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.navbar .nav-link {
+  font-size: 0.9rem;
+  border-radius: 7px;
+  padding: 8px 12px;
+  transition: background-color 0.15s ease;
+}
+
+.navbar .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link[aria-current="page"] {
+  background-color: var(--navbar-active);
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+
+/* 05. MENÚ LATERAL
+   ================================================== */
+
+.sidebar {
+  background-color: var(--page-bg);
+}
+
+.sidebar-navigation {
+  font-size: 0.88rem;
+}
+
+.sidebar .sidebar-item-container {
+  border-radius: 6px;
+}
+
+.sidebar .sidebar-link {
+  color: var(--muted);
+}
+
+.sidebar .sidebar-item-container:hover {
+  background-color: var(--surface-hover);
+}
+
+/* Página y parcial seleccionados */
+
+.sidebar .sidebar-item-container:has(> .active),
+.sidebar .sidebar-item-section:has(.sidebar-link.active)
+> .sidebar-item-container {
+  background-color: var(--sidebar-active);
+}
+
+.sidebar .sidebar-link.active,
+.sidebar .sidebar-item-section:has(.sidebar-link.active)
+> .sidebar-item-container > .sidebar-link {
+  color: var(--sidebar-active-text) !important;
+  font-weight: 600;
+}
+
+/* Índice de contenido derecho */
+
+#TOC {
+  font-size: 0.85rem;
+}
+
+#TOC .nav-link.active {
+  color: var(--accent);
+  border-left-color: var(--accent);
+}
+
+
+/* 06. PARCIALES DESPLEGABLES
+   ================================================== */
+
+.course-partial {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  margin-top: 28px;
+}
+
+.course-partial summary {
+  color: var(--text);
+  cursor: pointer;
+  font-size: 1.35rem;
+  font-weight: 650;
+  letter-spacing: -0.025em;
+}
+
+.course-partial summary:hover {
+  color: var(--accent);
+}
+
+.course-partial[open] summary {
+  margin-bottom: 22px;
+}
+
+
+/* 07. CUADRÍCULA DE SEMANAS
+   ================================================== */
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+
+/* 08. COLORES DE LAS TARJETAS
+   ================================================== */
+
+.week-card:nth-child(5n + 1) {
+  --week-accent: var(--blue);
+}
+
+.week-card:nth-child(5n + 2) {
+  --week-accent: var(--green);
+}
+
+.week-card:nth-child(5n + 3) {
+  --week-accent: var(--pink);
+}
+
+.week-card:nth-child(5n + 4) {
+  --week-accent: var(--gold);
+}
+
+.week-card:nth-child(5n + 5) {
+  --week-accent: var(--purple);
+}
+
+
+/* 09. TARJETAS SEMANALES
+   ================================================== */
+
+.week-card {
+  --week-accent: var(--blue);
+
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  min-height: 150px;
+  padding: 18px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--week-accent) 7%,
+    var(--page-bg)
+  );
+
+  border: 1px solid var(--week-accent);
+  border-radius: 11px;
+
+  color: var(--text) !important;
+  text-decoration: none !important;
+
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.week-card:hover {
+  transform: translateY(-3px);
+
+  background-color: color-mix(
+    in srgb,
+    var(--week-accent) 13%,
+    var(--page-bg)
+  );
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.07);
+
+  color: var(--text) !important;
+  text-decoration: none !important;
+}
+
+.week-number {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.week-title {
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+
+/* 10. BOTÓN EXPLORAR
+   ================================================== */
+
+.week-card::after {
+  content: "▶  Explorar";
+
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+
+  margin-top: auto;
+  padding: 5px 13px;
+
+  background-color: var(--week-accent);
+  color: var(--button-text);
+
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+
+/* 11. TABLAS
+   ================================================== */
+
+table {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+thead {
+  background-color: var(--surface);
+}
+
+th {
+  font-weight: 600;
+}
+
+th, td {
+  border-color: var(--border) !important;
+}
+
+tbody tr:hover {
+  background-color: var(--surface-hover);
+}
+
+
+/* 12. BLOQUES DE CONTENIDO
+   ================================================== */
+
+.callout {
+  border-radius: 8px;
+}
+
+blockquote {
+  color: var(--muted);
+  border-left: 3px solid var(--accent);
+}
+
+pre {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+figcaption {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+
+/* 13. ACCESIBILIDAD
+   ================================================== */
+
+a:focus-visible,
+summary:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.navbar a:focus-visible {
+  outline-color: #ffffff;
+}
+
+
+/* 14. DISEÑO RESPONSIVO
+   ================================================== */
+
+@media (max-width: 900px) {
+  .week-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .week-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .week-card {
+    min-height: 125px;
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.75rem;
+  }
+
+  .course-partial summary {
+    font-size: 1.15rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .week-card,
+  .navbar .nav-link {
+    transition: none;
+  }
+
+  .week-card:hover {
+    transform: none;
+  }
+}
+
+/* 15. TEMARIO
+   ================================================== */
+
+.schedule-blue {
+  --schedule-accent: var(--blue);
+}
+
+.schedule-green {
+  --schedule-accent: var(--green);
+}
+
+.schedule-pink {
+  --schedule-accent: var(--pink);
+}
+
+.schedule-card {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 25px 0;
+  background-color: var(--page-bg);
+}
+
+/* Encabezado del parcial */
+
+.schedule-card h2 {
+  margin: 0;
+  padding: 20px 22px 4px;
+  border: none;
+  color: var(--schedule-accent);
+  background-color: color-mix(
+    in srgb,
+    var(--schedule-accent) 10%,
+    var(--page-bg)
+  );
+}
+
+.schedule-card h2 + p {
+  margin: 0;
+  padding: 0 22px 18px;
+  color: var(--muted);
+  background-color: color-mix(
+    in srgb,
+    var(--schedule-accent) 10%,
+    var(--page-bg)
+  );
+}
+
+/* Calendario */
+
+.schedule-card table {
+  width: 100%;
+  margin: 0;
+}
+
+.schedule-card th,
+.schedule-card td {
+  padding: 14px 22px;
+  vertical-align: middle;
+}
+
+.schedule-card thead {
+  background-color: var(--surface);
+  color: var(--muted);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.schedule-card td:first-child {
+  width: 95px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.schedule-card tbody tr:hover {
+  background-color: var(--surface-hover);
+}
+
+/* Semana de evaluación */
+
+.schedule-card tbody tr:last-child {
+  --bs-table-bg: transparent;
+  background-color: color-mix(
+    in srgb,
+    var(--gold) 12%,
+    var(--page-bg)
+  );
+}
+
+.schedule-card tbody tr:last-child td {
+  color: var(--gold);
+  font-weight: 600;
+  border-bottom: none;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 550px) {
+  .schedule-card th,
+  .schedule-card td {
+    padding: 12px;
+    font-size: 0.85rem;
+  }
+
+  .schedule-card td:first-child {
+    width: 65px;
+  }
+
+  .schedule-card h2 {
+    font-size: 1.25rem;
+  }
+}
+
+/* 16. EVALUACIÓN
+   ================================================== */
+
+.evaluation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.evaluation-blue {
+  --evaluation-accent: var(--blue);
+}
+
+.evaluation-green {
+  --evaluation-accent: var(--green);
+}
+
+.evaluation-pink {
+  --evaluation-accent: var(--pink);
+}
+
+.evaluation-purple {
+  --evaluation-accent: var(--purple);
+}
+
+/* Tarjetas de criterios */
+
+.evaluation-card {
+  padding: 24px;
+  border: 1px solid var(--evaluation-accent);
+  border-radius: 12px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--evaluation-accent) 7%,
+    var(--page-bg)
+  );
+}
+
+.evaluation-percent {
+  display: block;
+  color: var(--evaluation-accent);
+  font-size: 2.8rem;
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
+
+.evaluation-card h3 {
+  margin: 12px 0 10px;
+  padding: 0;
+  border: none;
+  color: var(--text);
+  font-size: 1.1rem;
+}
+
+.evaluation-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+/* Indicaciones generales */
+
+.evaluation-note {
+  padding: 18px 22px;
+  margin: 20px 0;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background-color: var(--surface);
+  font-size: 0.9rem;
+}
+
+.evaluation-note p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* Go Nuts with Calculus! */
+
+.exploration-card {
+  position: relative;
+  margin-top: 30px;
+  padding: 28px;
+  border: 1px solid var(--gold);
+  border-radius: 14px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--gold) 8%,
+    var(--page-bg)
+  );
+}
+
+.exploration-card h2 {
+  color: var(--gold);
+  margin: 0 90px 22px 0;
+  padding: 0;
+  border: none;
+  font-size: 1.5rem;
+}
+
+.exploration-card h2::before {
+  content: "✦";
+  margin-right: 10px;
+}
+
+.exploration-badge {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--gold) 18%,
+    var(--page-bg)
+  );
+
+  color: var(--gold);
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.exploration-card ul {
+  list-style: none;
+  padding-left: 0;
+  margin: 20px 0;
+}
+
+.exploration-card li {
+  position: relative;
+  padding: 7px 0 7px 24px;
+}
+
+.exploration-card li::before {
+  content: "↗";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.exploration-card p:last-child {
+  margin-bottom: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--gold);
+  font-size: 0.9rem;
+}
+
+
+/* Adaptación para celulares */
+
+@media (max-width: 550px) {
+  .evaluation-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .evaluation-card {
+    padding: 18px;
+  }
+
+  .evaluation-percent {
+    font-size: 2.3rem;
+  }
+
+  .exploration-card {
+    padding: 20px;
+  }
+
+  .exploration-card h2 {
+    margin-right: 0;
+    font-size: 1.3rem;
+  }
+
+  .exploration-badge {
+    position: static;
+    display: inline-block;
+    margin-bottom: 8px;
+  }
+}
+
+/* 17. RECURSOS
+   ================================================== */
+
+/* Libro principal */
+
+.resource-feature {
+  padding: 28px;
+  margin: 25px 0;
+  border: 1px solid var(--blue);
+  border-radius: 14px;
+  background-color: color-mix(
+    in srgb, var(--blue) 7%, var(--page-bg)
+  );
+}
+
+.resource-label {
+  color: var(--blue);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.resource-feature h2 {
+  margin: 10px 0;
+  padding: 0;
+  border: none;
+  font-size: 1.6rem;
+}
+
+.resource-feature p {
+  margin-bottom: 8px;
+}
+
+.resource-feature p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+
+/* Bibliografía complementaria */
+
+.resource-books {
+  padding: 22px;
+  margin: 18px 0;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background-color: var(--surface);
+}
+
+.resource-books p {
+  margin-bottom: 5px;
+}
+
+.resource-books p:last-child {
+  margin-bottom: 0;
+}
+
+.resource-books hr {
+  margin: 18px 0;
+}
+
+
+/* Recursos digitales */
+
+.resource-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 20px 0 30px;
+}
+
+.resource-blue {
+  --resource-accent: var(--blue);
+}
+
+.resource-green {
+  --resource-accent: var(--green);
+}
+
+.resource-purple {
+  --resource-accent: var(--purple);
+}
+
+.resource-pink {
+  --resource-accent: var(--pink);
+}
+
+.resource-card {
+  position: relative;
+  padding: 22px;
+  border: 1px solid var(--resource-accent);
+  border-radius: 12px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--resource-accent) 7%,
+    var(--page-bg)
+  );
+
+  transition:
+    transform 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.resource-card:hover {
+  transform: translateY(-3px);
+  background-color: color-mix(
+    in srgb,
+    var(--resource-accent) 13%,
+    var(--page-bg)
+  );
+}
+
+.resource-card p {
+  margin-bottom: 5px;
+}
+
+.resource-card p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+main .resource-link {
+  display: inline-block;
+  padding-right: 24px;
+  color: var(--resource-accent);
+  font-size: 1.05rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+/* Toda la tarjeta funciona como enlace */
+
+.resource-link::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+}
+
+.resource-link::after {
+  content: "↗";
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  color: var(--resource-accent);
+  font-size: 1.2rem;
+}
+
+.resource-card:focus-within {
+  outline: 2px solid var(--resource-accent);
+  outline-offset: 3px;
+}
+
+
+/* Formularios */
+
+.formula-card {
+  position: relative;
+  padding: 18px 150px 18px 22px;
+  margin-bottom: 12px;
+
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 9px;
+
+  background-color: var(--surface);
+}
+
+.formula-card p {
+  margin-bottom: 3px;
+}
+
+.formula-card p:last-child {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.resource-status {
+  position: absolute;
+  top: 50%;
+  right: 20px;
+  transform: translateY(-50%);
+
+  padding: 4px 12px;
+  border-radius: 20px;
+  background-color: var(--page-bg);
+  color: var(--muted);
+
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+
+/* Adaptación para celulares */
+
+@media (max-width: 550px) {
+  .resource-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .resource-feature {
+    padding: 20px;
+  }
+
+  .resource-card {
+    padding: 18px;
+  }
+
+  .formula-card {
+    padding: 16px;
+  }
+
+  .resource-status {
+    position: static;
+    display: inline-block;
+    transform: none;
+    margin-bottom: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .resource-card {
+    transition: none;
+  }
+
+  .resource-card:hover {
+    transform: none;
+  }
+}
+
+/* 18. CÁLCULO E IA
+   ================================================== */
+
+/* Filosofía del curso */
+
+.ia-manifesto {
+  padding: 26px;
+  margin: 25px 0 35px;
+
+  background-color: var(--sidebar-active);
+  color: var(--sidebar-active-text);
+
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+
+  font-size: 1.15rem;
+  line-height: 1.8;
+}
+
+.ia-manifesto p {
+  margin: 0;
+}
+
+
+/* Resultados de la investigación */
+
+.ia-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.ia-stat-green {
+  --ia-accent: var(--green);
+}
+
+.ia-stat-blue {
+  --ia-accent: var(--blue);
+}
+
+.ia-stat-pink {
+  --ia-accent: var(--pink);
+}
+
+.ia-stat {
+  padding: 20px;
+  border: 1px solid var(--ia-accent);
+  border-radius: 12px;
+
+  background-color: color-mix(
+    in srgb,
+    var(--ia-accent) 7%,
+    var(--page-bg)
+  );
+}
+
+.ia-number {
+  display: block;
+  color: var(--ia-accent);
+  font-size: 2.5rem;
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.ia-stat p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+
+/* Pregunta para reflexionar */
+
+.ia-question {
+  margin: 24px 0;
+  padding: 24px;
+
+  background-color: color-mix(
+    in srgb, var(--gold) 8%, var(--page-bg)
+  );
+
+  border-left: 4px solid var(--gold);
+  border-radius: 8px;
+
+  color: var(--gold);
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+.ia-question p {
+  margin: 0;
+}
+
+
+/* Enlace al estudio original */
+
+main .ia-source {
+  display: inline-block;
+  padding: 8px 16px;
+
+  border: 1px solid var(--accent);
+  border-radius: 7px;
+
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ia-source::after {
+  content: " ↗";
+}
+
+.ia-source:hover {
+  background-color: var(--sidebar-active);
+}
+
+
+/* Johns Hopkins University */
+
+.ia-research-card {
+  margin: 22px 0;
+  padding: 26px;
+
+  border: 1px solid var(--purple);
+  border-radius: 12px;
+
+  background-color: color-mix(
+    in srgb, var(--purple) 6%, var(--page-bg)
+  );
+}
+
+.ia-institution {
+  display: block;
+  color: var(--purple);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.ia-research-card li {
+  margin-bottom: 8px;
+}
+
+.ia-research-card ul {
+  margin-bottom: 0;
+}
+
+
+/* Piensa, Explora y Comprueba */
+
+.ia-workflow {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 24px 0;
+}
+
+.ia-step-blue {
+  --step-accent: var(--blue);
+}
+
+.ia-step-purple {
+  --step-accent: var(--purple);
+}
+
+.ia-step-green {
+  --step-accent: var(--green);
+}
+
+.ia-step {
+  padding: 22px;
+  border: 1px solid var(--step-accent);
+  border-radius: 12px;
+
+  background-color: color-mix(
+    in srgb, var(--step-accent) 7%, var(--page-bg)
+  );
+}
+
+.ia-step h3 {
+  margin: 0 0 12px;
+  color: var(--step-accent);
+  font-size: 1.3rem;
+}
+
+.ia-step p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+
+/* Reflexión final */
+
+.ia-closing {
+  margin: 30px 0;
+  padding: 24px 15px;
+  border-top: 1px solid var(--border);
+
+  text-align: center;
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
+.ia-closing p {
+  margin: 0;
+}
+
+
+/* Adaptación para celulares */
+
+@media (max-width: 650px) {
+  .ia-stats,
+  .ia-workflow {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .ia-manifesto,
+  .ia-research-card,
+  .ia-question {
+    padding: 20px;
+  }
+
+  .ia-manifesto {
+    font-size: 1rem;
+  }
+
+  .ia-number {
+    font-size: 2.2rem;
+  }
+}
+/* Acabado de tarjetas informativas */
+
+.ia-manifesto,
+.ia-question,
+.evaluation-note,
+.formula-card {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}

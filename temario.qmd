@@ -1,0 +1,54 @@
+---
+title: "Temario"
+subtitle: "16 semanas · 3 parciales · 48 horas"
+toc: false
+---
+
+::: {.schedule-card .schedule-blue}
+
+## Parcial 1
+
+Fundamentos de la integración
+
+| Semana | Tema |
+|:-------|:-----|
+| 1 | Antiderivadas e integración inmediata |
+| 2 | Integración por sustitución |
+| 3 | Sumas de Riemann e integral definida |
+| 4 | Teorema Fundamental del Cálculo |
+| 5 | Integración numérica |
+| 6 | **Examen del primer parcial** |
+
+:::
+
+::: {.schedule-card .schedule-green}
+
+## Parcial 2
+
+Técnicas de integración
+
+| Semana | Tema |
+|:-------|:-----|
+| 7 | Integración por partes |
+| 8 | Integrales trigonométricas |
+| 9 | Sustitución trigonométrica |
+| 10 | Fracciones parciales y selección de métodos de integración |
+| 11 | **Examen del segundo parcial** |
+
+:::
+
+::: {.schedule-card .schedule-pink}
+
+## Parcial 3
+
+Aplicaciones de la integración
+
+| Semana | Tema |
+|:-------|:-----|
+| 12 | Áreas entre curvas y longitud de arco |
+| 13 | Superficies y volúmenes de sólidos de revolución |
+| 14 | Aplicaciones en la física |
+| 15 | Momentos, centros de masa y centroides |
+| 16 | **Examen del tercer parcial** |
+
+:::

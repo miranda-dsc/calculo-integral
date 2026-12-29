@@ -1,0 +1,23 @@
+---
+title: "Go Nuts with Calculus!"
+subtitle: "Las matemáticas van más allá del pizarrón."
+---
+
+¿Hay algo del curso que te haya causado curiosidad? ¡Explóralo!
+
+Algunas ideas:
+
+- Construye una visualización interactiva en GeoGebra.
+- Explora una idea de un video de 3Blue1Brown.
+- Programa una simulación.
+- Inventa un cuento matemático.
+- Investiga una aplicación del cálculo en ingeniería.
+- Encuentra otra manera de resolver un problema.
+
+Puedes utilizar libros, papel, código, IA o cualquier herramienta que te ayude a explorar.
+
+Si descubres algo interesante, compártelo en clase.
+
+::: {.callout-note}
+Estas exploraciones son voluntarias y pueden acreditar uno de los tres sellos del parcial.
+:::

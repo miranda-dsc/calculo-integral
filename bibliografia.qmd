@@ -1,0 +1,108 @@
+---
+title: "Recursos"
+toc: false
+---
+
+::: {.resource-feature}
+
+[Libro principal]{.resource-label}
+
+## Cálculo de una variable
+
+Trascendentes tempranas
+
+Stewart, J., Clegg, D. y Watson, S. (2021). Cengage.
+
+---
+
+Las lecturas y ejercicios sugeridos del curso corresponden a este libro.
+
+:::
+
+## Para profundizar
+
+::: {.resource-books}
+
+**Cálculo con geometría analítica**
+
+Simmons, G. F.
+
+---
+
+**Cálculo diferencial e integral**
+
+Cuellar, J. (2023). 1.ª edición. McGraw Hill.
+
+:::
+
+Los libros ofrecen distintas maneras de entender las mismas ideas. No tienes que leerlos todos, pero vale la pena explorar más de una explicación.
+
+## Recursos digitales
+
+:::: {.resource-grid}
+
+::: {.resource-card .resource-blue}
+
+[MIT OpenCourseWare](https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/){.resource-link}
+
+Single Variable Calculus
+
+:::
+
+::: {.resource-card .resource-green}
+
+[3Blue1Brown](https://www.3blue1brown.com/topics/calculus){.resource-link}
+
+Essence of Calculus
+
+:::
+
+::: {.resource-card .resource-purple}
+
+[GeoGebra](https://www.geogebra.org/){.resource-link}
+
+Visualización matemática
+
+:::
+
+::: {.resource-card .resource-pink}
+
+[Wolfram Alpha](https://www.wolframalpha.com/){.resource-link}
+
+Cálculo simbólico
+
+:::
+
+::::
+
+## Formularios
+
+::: {.formula-card}
+
+[Próximamente]{.resource-status}
+
+**Parcial 1**
+
+Fundamentos de la integración
+
+:::
+
+::: {.formula-card}
+
+[Próximamente]{.resource-status}
+
+**Parcial 2**
+
+Técnicas de integración
+
+:::
+
+::: {.formula-card}
+
+[Próximamente]{.resource-status}
+
+**Parcial 3**
+
+Aplicaciones de la integración
+
+:::

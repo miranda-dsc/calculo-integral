@@ -1,0 +1,82 @@
+---
+title: "Criterios de Evaluación"
+toc: false
+---
+
+La calificación final es el promedio de los tres parciales.
+
+
+:::: {.evaluation-grid}
+
+::: {.evaluation-card .evaluation-blue}
+
+[35%]{.evaluation-percent}
+
+### Examen individual
+
+Calculadora científica y formulario.
+
+:::
+
+::: {.evaluation-card .evaluation-green}
+
+[25%]{.evaluation-percent}
+
+### Actividades de clase
+
+Tres sellos por parcial para obtener la calificación máxima. Conserva tus evidencias o fotografía las páginas completas.
+
+:::
+
+::: {.evaluation-card .evaluation-pink}
+
+[20%]{.evaluation-percent}
+
+### Tareas
+
+Ejercicios individuales sobre los temas que vayamos cubriendo. Se pueden entregar en papel o en línea.
+
+:::
+
+::: {.evaluation-card .evaluation-purple}
+
+[20%]{.evaluation-percent}
+
+### Quizzes online y lecturas
+
+Cuestionarios y preguntas conceptuales dentro o fuera de clase.
+
+:::
+
+::::
+
+::: {.evaluation-note}
+
+Se aceptan diferentes métodos de solución, excepto cuando se solicite una técnica específica.
+
+Las entregas, fechas límite y calificaciones estarán en **Google Classroom**.
+
+:::
+
+::: {.exploration-card}
+
+## Go Nuts with Calculus!
+
+[Opcional]{.exploration-badge}
+
+**¿Hay algo del curso que te haya causado curiosidad? ¡Explóralo!**
+
+- Construye una visualización en GeoGebra.
+- Explora una idea de un video de 3Blue1Brown.
+- Programa una simulación.
+- Inventa un cuento matemático.
+- Investiga una aplicación del cálculo en ingeniería.
+- Encuentra otra manera de resolver un problema.
+
+Puedes utilizar libros, papel, código, IA o cualquier herramienta que te ayude a explorar.
+
+Si descubres algo interesante, compártelo en clase.
+
+**Estas exploraciones son voluntarias y pueden acreditar uno de los tres sellos del parcial.**
+
+:::

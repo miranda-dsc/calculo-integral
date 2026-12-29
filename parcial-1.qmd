@@ -1,0 +1,29 @@
+---
+title: "Parcial 1 — Fundamentos de la integración"
+subtitle: "Semanas 1–6"
+---
+
+## Pregunta central
+
+¿Cómo podemos reconstruir una cantidad a partir de su cambio y calcular la acumulación de cantidades variables?
+
+## Objetivo
+
+Comprender la integración como operación inversa a la derivación y como proceso de acumulación, establecer la relación entre ambas interpretaciones mediante el Teorema Fundamental del Cálculo y calcular integrales de forma analítica y numérica.
+
+## Contenido
+
+| Semana | Tema |
+|---|---|
+| 1 | Antiderivadas e integración inmediata |
+| 2 | Integración por sustitución |
+| 3 | Sumas de Riemann e integral definida |
+| 4 | Teorema Fundamental del Cálculo |
+| 5 | Integración numérica |
+| 6 | Evaluación del primer parcial |
+
+## Bibliografía
+
+Stewart, Clegg y Watson. *Cálculo de una variable. Trascendentes tempranas*.
+
+Secciones 4.9, 5.1–5.5 y 7.7.

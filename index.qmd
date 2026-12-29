@@ -1,0 +1,61 @@
+---
+title: "¡Bienvenidos!"
+toc: false
+---
+
+Este semestre exploraremos las ideas detrás de la 
+integración y sus aplicaciones en ingeniería.
+
+**Universidad del Caribe:**  
+**Profesora:** Miranda Caralampio Barrios  
+**Horario:** [Días y horas]  
+**Salón:** [Aula]  
+**Contacto:** mcaralampio@ucaribe.edu.mx
+
+Cada semana tendremos dos horas de teoría y una hora 
+de taller. Aquí encontrarás el material, las lecturas 
+y los ejercicios que trabajaremos en clase.
+
+**Usamos papel para razonar.**  
+**Usamos la tecnología para explorar.**  
+**Usamos las matemáticas para justificar.**
+
+El material se publicará conforme avance el semestre.
+
+
+```{=html}
+<details class="course-partial" open>
+  <summary>Primer parcial — Comprender</summary>
+
+  <div class="week-grid">
+
+    <a class="week-card" href="semanas/semana-01.html">
+      <span class="week-number">SEMANA 1</span>
+      <span class="week-title">Antiderivadas e integración inmediata</span>
+    </a>
+
+    <a class="week-card" href="semanas/semana-02.html">
+      <span class="week-number">SEMANA 2</span>
+      <span class="week-title">Integración por sustitución</span>
+    </a>
+
+    <a class="week-card" href="semanas/semana-03.html">
+      <span class="week-number">SEMANA 3</span>
+      <span class="week-title">Sumas de Riemann e integral definida</span>
+    </a>
+
+    <a class="week-card" href="semanas/semana-04.html">
+      <span class="week-number">SEMANA 4</span>
+      <span class="week-title">Teorema Fundamental del Cálculo</span>
+    </a>
+
+    <a class="week-card" href="semanas/semana-05.html">
+      <span class="week-number">SEMANA 5</span>
+      <span class="week-title">Integración numérica</span>
+    </a>
+
+  </div>
+
+  <p>Semana 6 · Examen del primer parcial</p>
+</details>
+```

@@ -1,0 +1,79 @@
+project:
+  type: website
+  output-dir: docs
+
+lang: es
+
+website:
+  title: "Cálculo Integral"
+  search: true
+
+  navbar:
+    background: "#243D4C"
+    foreground: white
+    left:
+      - href: index.qmd
+        text: Inicio
+      - href: temario.qmd
+        text: Temario
+      - href: evaluacion.qmd
+        text: Evaluación
+      - href: bibliografia.qmd
+        text: Recursos
+      - href: ia-calculo.qmd
+        text: Cálculo e IA
+
+
+  sidebar:
+    style: docked
+    collapse-level: 1
+    contents:
+      - href: index.qmd
+        text: Inicio
+
+      - section: "Parcial 1 · Fundamentos"
+        href: parcial-1.qmd
+        contents:
+          - href: semanas/semana-01.qmd
+            text: "1. Antiderivadas"
+          - href: semanas/semana-02.qmd
+            text: "2. Integración por sustitución"
+          - href: semanas/semana-03.qmd
+            text: "3. Sumas de Riemann"
+          - href: semanas/semana-04.qmd
+            text: "4. Teorema Fundamental"
+          - href: semanas/semana-05.qmd
+            text: "5. Integración numérica"
+
+      - section: "Parcial 2 · Técnicas de integración"
+        href: parcial-2.qmd
+        contents:
+          - href: semanas/semana-07.qmd
+            text: "7. Integración por partes"
+          - href: semanas/semana-08.qmd
+            text: "8. Integrales trigonométricas"
+          - href: semanas/semana-09.qmd
+            text: "9. Sustitución trigonométrica"
+          - href: semanas/semana-10.qmd
+            text: "10. Fracciones parciales"
+
+      - section: "Parcial 3 · Aplicaciones"
+        href: parcial-3.qmd
+        contents:
+          - href: semanas/semana-12.qmd
+            text: "12. Áreas y longitud de arco"
+          - href: semanas/semana-13.qmd
+            text: "13. Superficies y volúmenes"
+          - href: semanas/semana-14.qmd
+            text: "14. Aplicaciones físicas"
+          - href: semanas/semana-15.qmd
+            text: "15. Momentos y centroides"
+
+format:
+  html:
+    theme:
+      light: flatly
+      dark: darkly
+    css: styles.css
+    toc: true
+    html-math-method: mathjax

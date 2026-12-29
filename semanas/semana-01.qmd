@@ -1,0 +1,127 @@
+---
+title: "Semana 1 — Antiderivadas e integración inmediata"
+---
+
+## Una pregunta para comenzar
+
+Si dos funciones tienen la misma derivada, 
+¿son necesariamente iguales?
+
+Durante esta semana exploraremos cómo recuperar 
+una función a partir de su derivada.
+
+## Lecturas
+
+**Stewart:** secciones 4.9 y 5.4 (integrales indefinidas).
+
+## Antiderivadas
+
+Una función $F$ es una antiderivada de $f$ en un 
+intervalo si
+
+$$
+F'(x)=f(x).
+$$
+
+Por ejemplo, las funciones
+
+$$
+F(x)=x^2,\qquad G(x)=x^2+3,\qquad H(x)=x^2-5
+$$
+
+tienen la misma derivada:
+
+$$
+F'(x)=G'(x)=H'(x)=2x.
+$$
+
+Esto nos lleva al concepto de integral indefinida:
+
+$$
+\int f(x)\,dx=F(x)+C.
+$$
+
+La constante $C$ representa una familia de funciones, 
+no solamente un número que añadimos por costumbre.
+
+::: {.callout-tip}
+## Piensa un momento
+
+Dibuja las tres funciones anteriores.
+
+¿Qué cambia entre ellas? ¿Qué permanece igual?
+:::
+
+## Integración inmediata
+
+Podemos obtener antiderivadas utilizando nuestro 
+conocimiento de las reglas de derivación.
+
+| Función | Integral indefinida |
+|---|---|
+| $x^n$ | $\dfrac{x^{n+1}}{n+1}+C,\quad n\neq -1$ |
+| $\dfrac{1}{x}$ | $\ln\lvert x\rvert+C$ |
+| $e^x$ | $e^x+C$ |
+| $\cos x$ | $\sin x+C$ |
+| $\sin x$ | $-\cos x+C$ |
+
+Recuerda considerar el dominio de las funciones.
+
+**¿Por qué la regla de las potencias no funciona 
+cuando $n=-1$?**
+
+## Un ejemplo
+
+Consideremos
+
+$$
+\int (3x^2-4\cos x)\,dx.
+$$
+
+Aplicando la linealidad de la integral:
+
+$$
+\begin{aligned}
+\int (3x^2-4\cos x)\,dx
+&=3\int x^2\,dx-4\int\cos x\,dx\\
+&=x^3-4\sin x+C.
+\end{aligned}
+$$
+
+¿Cómo sabemos que el resultado es correcto?
+
+Derivando:
+
+$$
+\frac{d}{dx}(x^3-4\sin x+C)
+=3x^2-4\cos x.
+$$
+
+## Taller de Cálculo
+
+Ejercicios sugeridos de Stewart, sección 4.9:
+
+- Clase: 5, 9, 11 y 17.
+- Taller: 19, 21, 35 y 43.
+
+Puedes trabajar individualmente o en equipo.
+
+Intenta también encontrar dos funciones diferentes 
+que tengan la misma derivada. Representa sus gráficas 
+y explica qué relación existe entre ellas.
+
+## Lo esencial
+
+Al terminar esta semana deberías poder:
+
+- Explicar qué es una antiderivada.
+- Interpretar la constante de integración.
+- Integrar funciones algebraicas y trascendentes básicas.
+- Comprobar una antiderivada mediante derivación.
+
+## Para los curiosos
+
+[3Blue1Brown — Essence of Calculus](https://www.3blue1brown.com/topics/calculus)
+
+Una perspectiva visual sobre las ideas fundamentales 
+del cálculo.

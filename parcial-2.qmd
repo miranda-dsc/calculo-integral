@@ -1,0 +1,28 @@
+---
+title: "Parcial 2 — Técnicas de integración"
+subtitle: "Semanas 7–11"
+---
+
+## Pregunta central
+
+¿Cómo podemos transformar un problema de integración aparentemente complicado en uno que sepamos resolver?
+
+## Objetivo
+
+Desarrollar fluidez en las principales técnicas de integración, comprender sus fundamentos matemáticos, identificar patrones y seleccionar estrategias apropiadas para obtener y verificar antiderivadas.
+
+## Contenido
+
+| Semana | Tema |
+|---|---|
+| 7 | Integración por partes |
+| 8 | Integrales trigonométricas |
+| 9 | Sustitución trigonométrica |
+| 10 | Fracciones parciales y estrategias de integración |
+| 11 | Evaluación del segundo parcial |
+
+## Bibliografía
+
+Stewart, Clegg y Watson. *Cálculo de una variable. Trascendentes tempranas*.
+
+Secciones 7.1–7.5.

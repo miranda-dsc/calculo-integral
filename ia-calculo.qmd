@@ -1,0 +1,145 @@
+---
+title: "Cálculo en la era de la IA"
+---
+
+La inteligencia artificial ha cambiado la forma en que estudiamos, resolvemos problemas y exploramos las matemáticas.
+
+Pero resolver un problema y aprender a resolverlo no son necesariamente lo mismo.
+
+::: {.ia-manifesto}
+
+**Usamos papel para razonar.**
+
+**Usamos la tecnología para explorar.**
+
+**Usamos las matemáticas para justificar.**
+
+:::
+
+## ¿Qué nos dice la investigación?
+
+En 2026, un estudio preliminar de Strömberg, Lei y Wu analizó a 26,811 estudiantes de secundaria y bachillerato en China.
+
+Los investigadores estimaron los siguientes cambios asociados al uso de IA:
+
+:::: {.ia-stats}
+
+::: {.ia-stat .ia-stat-green}
+
+[+18%]{.ia-number}
+
+Calificaciones en tareas
+
+:::
+
+::: {.ia-stat .ia-stat-blue}
+
+[−30%]{.ia-number}
+
+Tiempo dedicado a las tareas
+
+:::
+
+::: {.ia-stat .ia-stat-pink}
+
+[−20%]{.ia-number}
+
+Calificaciones en exámenes después de seis meses
+
+:::
+
+::::
+
+::: {layout-ncol=2}
+
+![Calificaciones en tareas](images/ia-tareas.JPG)
+
+![Calificaciones en exámenes](images/ia-examenes.JPG)
+
+:::
+
+*Gráficas: The Economist, basadas en Strömberg et al. (2026).*
+
+Los resultados negativos se concentraron principalmente entre quienes parecían delegar sus tareas a la IA.
+
+Aunque este estudio no se realizó con estudiantes universitarios, plantea una pregunta interesante:
+
+::: {.ia-question}
+
+¿Estamos aprendiendo más o simplemente terminando nuestras tareas más rápido?
+
+:::
+
+[Consultar el estudio original](https://cepr.org/publications/dp21577){.ia-source}
+
+## Las matemáticas en la era de la IA
+
+::: {.ia-research-card}
+
+[Johns Hopkins University]{.ia-institution}
+
+En noviembre de 2026, el Departamento de Matemáticas de Johns Hopkins University publicó nuevas orientaciones para aspirantes a doctorado y puestos de investigación.
+
+Su enfoque prioriza la comprensión matemática, la transparencia en el uso de IA y la capacidad de explicar el trabajo presentado.
+
+**No basta con producir resultados interesantes: también es necesario comprenderlos.**
+
+---
+
+Consulta sus publicaciones:
+
+- [Math in the age of AI](https://mathematics.jhu.edu/2026/11/20/math-in-the-age-of-ai/)
+- [Our PhD program in the age of AI](https://mathematics.jhu.edu/graduate/admissions/)
+- [Hiring for research-intensive positions in the age of AI](https://mathematics.jhu.edu/about/jobs/)
+
+:::
+
+## ¿Cómo trabajaremos en este curso?
+
+:::: {.ia-workflow}
+
+::: {.ia-step .ia-step-blue}
+
+### Piensa
+
+Intenta resolver el problema, dibuja, formula preguntas y desarrolla tus propias ideas.
+
+:::
+
+::: {.ia-step .ia-step-purple}
+
+### Explora
+
+Utiliza libros, GeoGebra, código, videos o inteligencia artificial para descubrir nuevas perspectivas.
+
+:::
+
+::: {.ia-step .ia-step-green}
+
+### Comprueba
+
+Verifica los resultados y asegúrate de que puedes explicar por qué funcionan.
+
+:::
+
+::::
+
+::: {.evaluation-note}
+
+**El uso de IA es opcional.** No necesitas utilizarla para completar este curso.
+
+Puedes utilizar herramientas digitales para aprender, pero en las evaluaciones individuales deberás demostrar tus propios conocimientos, utilizando únicamente los recursos autorizados.
+
+:::
+
+::: {.callout-tip}
+## Una sugerencia
+
+En lugar de pedirle a la IA que resuelva un ejercicio, intenta pedirle una pista, un contraejemplo o una pregunta que te ayude a descubrir la solución.
+:::
+
+::: {.ia-closing}
+
+La idea no es competir contra la tecnología, sino aprender a utilizarla sin dejar de pensar.
+
+:::

@@ -1,0 +1,404 @@
+[
+  {
+    "objectID": "parcial-2.html",
+    "href": "parcial-2.html",
+    "title": "Parcial 2 — Técnicas de integración",
+    "section": "",
+    "text": "¿Cómo podemos transformar un problema de integración aparentemente complicado en uno que sepamos resolver?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 2 · Técnicas de integración"
+    ]
+  },
+  {
+    "objectID": "parcial-2.html#pregunta-central",
+    "href": "parcial-2.html#pregunta-central",
+    "title": "Parcial 2 — Técnicas de integración",
+    "section": "",
+    "text": "¿Cómo podemos transformar un problema de integración aparentemente complicado en uno que sepamos resolver?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 2 · Técnicas de integración"
+    ]
+  },
+  {
+    "objectID": "parcial-2.html#objetivo",
+    "href": "parcial-2.html#objetivo",
+    "title": "Parcial 2 — Técnicas de integración",
+    "section": "Objetivo",
+    "text": "Objetivo\nDesarrollar fluidez en las principales técnicas de integración, comprender sus fundamentos matemáticos, identificar patrones y seleccionar estrategias apropiadas para obtener y verificar antiderivadas.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 2 · Técnicas de integración"
+    ]
+  },
+  {
+    "objectID": "parcial-2.html#contenido",
+    "href": "parcial-2.html#contenido",
+    "title": "Parcial 2 — Técnicas de integración",
+    "section": "Contenido",
+    "text": "Contenido\n\n\n\nSemana\nTema\n\n\n\n\n7\nIntegración por partes\n\n\n8\nIntegrales trigonométricas\n\n\n9\nSustitución trigonométrica\n\n\n10\nFracciones parciales y estrategias de integración\n\n\n11\nEvaluación del segundo parcial",
+    "crumbs": [
+      "Inicio",
+      "Parcial 2 · Técnicas de integración"
+    ]
+  },
+  {
+    "objectID": "parcial-2.html#bibliografía",
+    "href": "parcial-2.html#bibliografía",
+    "title": "Parcial 2 — Técnicas de integración",
+    "section": "Bibliografía",
+    "text": "Bibliografía\nStewart, Clegg y Watson. Cálculo de una variable. Trascendentes tempranas.\nSecciones 7.1–7.5.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 2 · Técnicas de integración"
+    ]
+  },
+  {
+    "objectID": "parcial-1.html",
+    "href": "parcial-1.html",
+    "title": "Parcial 1 — Fundamentos de la integración",
+    "section": "",
+    "text": "¿Cómo podemos reconstruir una cantidad a partir de su cambio y calcular la acumulación de cantidades variables?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos"
+    ]
+  },
+  {
+    "objectID": "parcial-1.html#pregunta-central",
+    "href": "parcial-1.html#pregunta-central",
+    "title": "Parcial 1 — Fundamentos de la integración",
+    "section": "",
+    "text": "¿Cómo podemos reconstruir una cantidad a partir de su cambio y calcular la acumulación de cantidades variables?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos"
+    ]
+  },
+  {
+    "objectID": "parcial-1.html#objetivo",
+    "href": "parcial-1.html#objetivo",
+    "title": "Parcial 1 — Fundamentos de la integración",
+    "section": "Objetivo",
+    "text": "Objetivo\nComprender la integración como operación inversa a la derivación y como proceso de acumulación, establecer la relación entre ambas interpretaciones mediante el Teorema Fundamental del Cálculo y calcular integrales de forma analítica y numérica.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos"
+    ]
+  },
+  {
+    "objectID": "parcial-1.html#contenido",
+    "href": "parcial-1.html#contenido",
+    "title": "Parcial 1 — Fundamentos de la integración",
+    "section": "Contenido",
+    "text": "Contenido\n\n\n\nSemana\nTema\n\n\n\n\n1\nAntiderivadas e integración inmediata\n\n\n2\nIntegración por sustitución\n\n\n3\nSumas de Riemann e integral definida\n\n\n4\nTeorema Fundamental del Cálculo\n\n\n5\nIntegración numérica\n\n\n6\nEvaluación del primer parcial",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos"
+    ]
+  },
+  {
+    "objectID": "parcial-1.html#bibliografía",
+    "href": "parcial-1.html#bibliografía",
+    "title": "Parcial 1 — Fundamentos de la integración",
+    "section": "Bibliografía",
+    "text": "Bibliografía\nStewart, Clegg y Watson. Cálculo de una variable. Trascendentes tempranas.\nSecciones 4.9, 5.1–5.5 y 7.7.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "¡Bienvenidos!",
+    "section": "",
+    "text": "Este semestre exploraremos las ideas detrás de la integración y sus aplicaciones en ingeniería.\nUniversidad del Caribe:\nProfesora: Miranda Caralampio Barrios\nHorario: [Días y horas]\nSalón: [Aula]\nContacto: mcaralampio@ucaribe.edu.mx\nCada semana tendremos dos horas de teoría y una hora de taller. Aquí encontrarás el material, las lecturas y los ejercicios que trabajaremos en clase.\nUsamos papel para razonar.\nUsamos la tecnología para explorar.\nUsamos las matemáticas para justificar.\nEl material se publicará conforme avance el semestre.\n\n  Primer parcial — Comprender\n\n  \n\n    \n      SEMANA 1\n      Antiderivadas e integración inmediata\n    \n\n    \n      SEMANA 2\n      Integración por sustitución\n    \n\n    \n      SEMANA 3\n      Sumas de Riemann e integral definida\n    \n\n    \n      SEMANA 4\n      Teorema Fundamental del Cálculo\n    \n\n    \n      SEMANA 5\n      Integración numérica\n    \n\n  \n\n  Semana 6 · Examen del primer parcial",
+    "crumbs": [
+      "Inicio"
+    ]
+  },
+  {
+    "objectID": "bibliografia.html",
+    "href": "bibliografia.html",
+    "title": "Recursos",
+    "section": "",
+    "text": "Libro principal\n\n\nTrascendentes tempranas\nStewart, J., Clegg, D. y Watson, S. (2021). Cengage.\n\nLas lecturas y ejercicios sugeridos del curso corresponden a este libro."
+  },
+  {
+    "objectID": "bibliografia.html#cálculo-de-una-variable",
+    "href": "bibliografia.html#cálculo-de-una-variable",
+    "title": "Recursos",
+    "section": "",
+    "text": "Trascendentes tempranas\nStewart, J., Clegg, D. y Watson, S. (2021). Cengage.\n\nLas lecturas y ejercicios sugeridos del curso corresponden a este libro."
+  },
+  {
+    "objectID": "bibliografia.html#para-profundizar",
+    "href": "bibliografia.html#para-profundizar",
+    "title": "Recursos",
+    "section": "Para profundizar",
+    "text": "Para profundizar\n\nCálculo con geometría analítica\nSimmons, G. F.\n\nCálculo diferencial e integral\nCuellar, J. (2023). 1.ª edición. McGraw Hill.\n\nLos libros ofrecen distintas maneras de entender las mismas ideas. No tienes que leerlos todos, pero vale la pena explorar más de una explicación."
+  },
+  {
+    "objectID": "bibliografia.html#recursos-digitales",
+    "href": "bibliografia.html#recursos-digitales",
+    "title": "Recursos",
+    "section": "Recursos digitales",
+    "text": "Recursos digitales\n\n\nMIT OpenCourseWare\nSingle Variable Calculus\n\n\n3Blue1Brown\nEssence of Calculus\n\n\nGeoGebra\nVisualización matemática\n\n\nWolfram Alpha\nCálculo simbólico"
+  },
+  {
+    "objectID": "bibliografia.html#formularios",
+    "href": "bibliografia.html#formularios",
+    "title": "Recursos",
+    "section": "Formularios",
+    "text": "Formularios\n\nPróximamente\nParcial 1\nFundamentos de la integración\n\n\nPróximamente\nParcial 2\nTécnicas de integración\n\n\nPróximamente\nParcial 3\nAplicaciones de la integración"
+  },
+  {
+    "objectID": "temario.html",
+    "href": "temario.html",
+    "title": "Temario",
+    "section": "",
+    "text": "Fundamentos de la integración\n\n\n\nSemana\nTema\n\n\n\n\n1\nAntiderivadas e integración inmediata\n\n\n2\nIntegración por sustitución\n\n\n3\nSumas de Riemann e integral definida\n\n\n4\nTeorema Fundamental del Cálculo\n\n\n5\nIntegración numérica\n\n\n6\nExamen del primer parcial"
+  },
+  {
+    "objectID": "temario.html#parcial-1",
+    "href": "temario.html#parcial-1",
+    "title": "Temario",
+    "section": "",
+    "text": "Fundamentos de la integración\n\n\n\nSemana\nTema\n\n\n\n\n1\nAntiderivadas e integración inmediata\n\n\n2\nIntegración por sustitución\n\n\n3\nSumas de Riemann e integral definida\n\n\n4\nTeorema Fundamental del Cálculo\n\n\n5\nIntegración numérica\n\n\n6\nExamen del primer parcial"
+  },
+  {
+    "objectID": "temario.html#parcial-2",
+    "href": "temario.html#parcial-2",
+    "title": "Temario",
+    "section": "Parcial 2",
+    "text": "Parcial 2\nTécnicas de integración\n\n\n\nSemana\nTema\n\n\n\n\n7\nIntegración por partes\n\n\n8\nIntegrales trigonométricas\n\n\n9\nSustitución trigonométrica\n\n\n10\nFracciones parciales y selección de métodos de integración\n\n\n11\nExamen del segundo parcial"
+  },
+  {
+    "objectID": "temario.html#parcial-3",
+    "href": "temario.html#parcial-3",
+    "title": "Temario",
+    "section": "Parcial 3",
+    "text": "Parcial 3\nAplicaciones de la integración\n\n\n\nSemana\nTema\n\n\n\n\n12\nÁreas entre curvas y longitud de arco\n\n\n13\nSuperficies y volúmenes de sólidos de revolución\n\n\n14\nAplicaciones en la física\n\n\n15\nMomentos, centros de masa y centroides\n\n\n16\nExamen del tercer parcial"
+  },
+  {
+    "objectID": "go-nuts.html",
+    "href": "go-nuts.html",
+    "title": "Go Nuts with Calculus!",
+    "section": "",
+    "text": "¿Hay algo del curso que te haya causado curiosidad? ¡Explóralo!\nAlgunas ideas:\n\nConstruye una visualización interactiva en GeoGebra.\nExplora una idea de un video de 3Blue1Brown.\nPrograma una simulación.\nInventa un cuento matemático.\nInvestiga una aplicación del cálculo en ingeniería.\nEncuentra otra manera de resolver un problema.\n\nPuedes utilizar libros, papel, código, IA o cualquier herramienta que te ayude a explorar.\nSi descubres algo interesante, compártelo en clase.\n\n\n\n\n\n\nNota\n\n\n\nEstas exploraciones son voluntarias y pueden acreditar uno de los tres sellos del parcial."
+  },
+  {
+    "objectID": "semanas/semana-01.html",
+    "href": "semanas/semana-01.html",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "",
+    "text": "Si dos funciones tienen la misma derivada, ¿son necesariamente iguales?\nDurante esta semana exploraremos cómo recuperar una función a partir de su derivada.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#una-pregunta-para-comenzar",
+    "href": "semanas/semana-01.html#una-pregunta-para-comenzar",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "",
+    "text": "Si dos funciones tienen la misma derivada, ¿son necesariamente iguales?\nDurante esta semana exploraremos cómo recuperar una función a partir de su derivada.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#lecturas",
+    "href": "semanas/semana-01.html#lecturas",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Lecturas",
+    "text": "Lecturas\nStewart: secciones 4.9 y 5.4 (integrales indefinidas).",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#antiderivadas",
+    "href": "semanas/semana-01.html#antiderivadas",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Antiderivadas",
+    "text": "Antiderivadas\nUna función \\(F\\) es una antiderivada de \\(f\\) en un intervalo si\n\\[\nF'(x)=f(x).\n\\]\nPor ejemplo, las funciones\n\\[\nF(x)=x^2,\\qquad G(x)=x^2+3,\\qquad H(x)=x^2-5\n\\]\ntienen la misma derivada:\n\\[\nF'(x)=G'(x)=H'(x)=2x.\n\\]\nEsto nos lleva al concepto de integral indefinida:\n\\[\n\\int f(x)\\,dx=F(x)+C.\n\\]\nLa constante \\(C\\) representa una familia de funciones, no solamente un número que añadimos por costumbre.\n\n\n\n\n\n\nTipPiensa un momento\n\n\n\nDibuja las tres funciones anteriores.\n¿Qué cambia entre ellas? ¿Qué permanece igual?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#integración-inmediata",
+    "href": "semanas/semana-01.html#integración-inmediata",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Integración inmediata",
+    "text": "Integración inmediata\nPodemos obtener antiderivadas utilizando nuestro conocimiento de las reglas de derivación.\n\n\n\nFunción\nIntegral indefinida\n\n\n\n\n\\(x^n\\)\n\\(\\dfrac{x^{n+1}}{n+1}+C,\\quad n\\neq -1\\)\n\n\n\\(\\dfrac{1}{x}\\)\n\\(\\ln\\lvert x\\rvert+C\\)\n\n\n\\(e^x\\)\n\\(e^x+C\\)\n\n\n\\(\\cos x\\)\n\\(\\sin x+C\\)\n\n\n\\(\\sin x\\)\n\\(-\\cos x+C\\)\n\n\n\nRecuerda considerar el dominio de las funciones.\n¿Por qué la regla de las potencias no funciona cuando \\(n=-1\\)?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#un-ejemplo",
+    "href": "semanas/semana-01.html#un-ejemplo",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Un ejemplo",
+    "text": "Un ejemplo\nConsideremos\n\\[\n\\int (3x^2-4\\cos x)\\,dx.\n\\]\nAplicando la linealidad de la integral:\n\\[\n\\begin{aligned}\n\\int (3x^2-4\\cos x)\\,dx\n&=3\\int x^2\\,dx-4\\int\\cos x\\,dx\\\\\n&=x^3-4\\sin x+C.\n\\end{aligned}\n\\]\n¿Cómo sabemos que el resultado es correcto?\nDerivando:\n\\[\n\\frac{d}{dx}(x^3-4\\sin x+C)\n=3x^2-4\\cos x.\n\\]",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#taller-de-cálculo",
+    "href": "semanas/semana-01.html#taller-de-cálculo",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Taller de Cálculo",
+    "text": "Taller de Cálculo\nEjercicios sugeridos de Stewart, sección 4.9:\n\nClase: 5, 9, 11 y 17.\nTaller: 19, 21, 35 y 43.\n\nPuedes trabajar individualmente o en equipo.\nIntenta también encontrar dos funciones diferentes que tengan la misma derivada. Representa sus gráficas y explica qué relación existe entre ellas.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#lo-esencial",
+    "href": "semanas/semana-01.html#lo-esencial",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Lo esencial",
+    "text": "Lo esencial\nAl terminar esta semana deberías poder:\n\nExplicar qué es una antiderivada.\nInterpretar la constante de integración.\nIntegrar funciones algebraicas y trascendentes básicas.\nComprobar una antiderivada mediante derivación.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "semanas/semana-01.html#para-los-curiosos",
+    "href": "semanas/semana-01.html#para-los-curiosos",
+    "title": "Semana 1 — Antiderivadas e integración inmediata",
+    "section": "Para los curiosos",
+    "text": "Para los curiosos\n3Blue1Brown — Essence of Calculus\nUna perspectiva visual sobre las ideas fundamentales del cálculo.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 1 · Fundamentos",
+      "1. Antiderivadas"
+    ]
+  },
+  {
+    "objectID": "ia-calculo.html",
+    "href": "ia-calculo.html",
+    "title": "Cálculo en la era de la IA",
+    "section": "",
+    "text": "La inteligencia artificial ha cambiado la forma en que estudiamos, resolvemos problemas y exploramos las matemáticas.\nPero resolver un problema y aprender a resolverlo no son necesariamente lo mismo."
+  },
+  {
+    "objectID": "ia-calculo.html#qué-nos-dice-la-investigación",
+    "href": "ia-calculo.html#qué-nos-dice-la-investigación",
+    "title": "Cálculo en la era de la IA",
+    "section": "¿Qué nos dice la investigación?",
+    "text": "¿Qué nos dice la investigación?\nEn 2026, un estudio preliminar de Strömberg, Lei y Wu analizó a 26,811 estudiantes de secundaria y bachillerato en China.\nLos investigadores estimaron los siguientes cambios asociados al uso de IA:\n\n\n+18%\nCalificaciones en tareas\n\n\n−30%\nTiempo dedicado a las tareas\n\n\n−20%\nCalificaciones en exámenes después de seis meses\n\n\n\n\n\n\n\n\nCalificaciones en tareas\n\n\n\n\n\n\n\nCalificaciones en exámenes\n\n\n\n\n\nGráficas: The Economist, basadas en Strömberg et al. (2026).\nLos resultados negativos se concentraron principalmente entre quienes parecían delegar sus tareas a la IA.\nAunque este estudio no se realizó con estudiantes universitarios, plantea una pregunta interesante:\n\n¿Estamos aprendiendo más o simplemente terminando nuestras tareas más rápido?\n\nConsultar el estudio original"
+  },
+  {
+    "objectID": "ia-calculo.html#las-matemáticas-en-la-era-de-la-ia",
+    "href": "ia-calculo.html#las-matemáticas-en-la-era-de-la-ia",
+    "title": "Cálculo en la era de la IA",
+    "section": "Las matemáticas en la era de la IA",
+    "text": "Las matemáticas en la era de la IA\n\nJohns Hopkins University\nEn noviembre de 2026, el Departamento de Matemáticas de Johns Hopkins University publicó nuevas orientaciones para aspirantes a doctorado y puestos de investigación.\nSu enfoque prioriza la comprensión matemática, la transparencia en el uso de IA y la capacidad de explicar el trabajo presentado.\nNo basta con producir resultados interesantes: también es necesario comprenderlos.\n\nConsulta sus publicaciones:\n\nMath in the age of AI\nOur PhD program in the age of AI\nHiring for research-intensive positions in the age of AI"
+  },
+  {
+    "objectID": "ia-calculo.html#cómo-trabajaremos-en-este-curso",
+    "href": "ia-calculo.html#cómo-trabajaremos-en-este-curso",
+    "title": "Cálculo en la era de la IA",
+    "section": "¿Cómo trabajaremos en este curso?",
+    "text": "¿Cómo trabajaremos en este curso?\n\n\nPiensa\nIntenta resolver el problema, dibuja, formula preguntas y desarrolla tus propias ideas.\n\n\nExplora\nUtiliza libros, GeoGebra, código, videos o inteligencia artificial para descubrir nuevas perspectivas.\n\n\nComprueba\nVerifica los resultados y asegúrate de que puedes explicar por qué funcionan.\n\n\n\nEl uso de IA es opcional. No necesitas utilizarla para completar este curso.\nPuedes utilizar herramientas digitales para aprender, pero en las evaluaciones individuales deberás demostrar tus propios conocimientos, utilizando únicamente los recursos autorizados.\n\n\n\n\n\n\n\nTipUna sugerencia\n\n\n\nEn lugar de pedirle a la IA que resuelva un ejercicio, intenta pedirle una pista, un contraejemplo o una pregunta que te ayude a descubrir la solución.\n\n\n\nLa idea no es competir contra la tecnología, sino aprender a utilizarla sin dejar de pensar."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "parcial-3.html",
+    "href": "parcial-3.html",
+    "title": "Parcial 3 — Aplicaciones de la integración",
+    "section": "",
+    "text": "¿Cómo podemos construir modelos matemáticos para medir cantidades geométricas y físicas que no podemos calcular directamente?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 3 · Aplicaciones"
+    ]
+  },
+  {
+    "objectID": "parcial-3.html#pregunta-central",
+    "href": "parcial-3.html#pregunta-central",
+    "title": "Parcial 3 — Aplicaciones de la integración",
+    "section": "",
+    "text": "¿Cómo podemos construir modelos matemáticos para medir cantidades geométricas y físicas que no podemos calcular directamente?",
+    "crumbs": [
+      "Inicio",
+      "Parcial 3 · Aplicaciones"
+    ]
+  },
+  {
+    "objectID": "parcial-3.html#objetivo",
+    "href": "parcial-3.html#objetivo",
+    "title": "Parcial 3 — Aplicaciones de la integración",
+    "section": "Objetivo",
+    "text": "Objetivo\nFormular y resolver integrales que representen áreas, longitudes, superficies, volúmenes, trabajo, fuerzas y distribuciones de masa, justificando los modelos matemáticos y la interpretación física y geométrica de sus resultados.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 3 · Aplicaciones"
+    ]
+  },
+  {
+    "objectID": "parcial-3.html#contenido",
+    "href": "parcial-3.html#contenido",
+    "title": "Parcial 3 — Aplicaciones de la integración",
+    "section": "Contenido",
+    "text": "Contenido\n\n\n\nSemana\nTema\n\n\n\n\n12\nÁreas entre curvas y longitud de arco\n\n\n13\nSuperficies y volúmenes de revolución\n\n\n14\nAplicaciones físicas de la integración\n\n\n15\nMomentos, centros de masa y centroides\n\n\n16\nEvaluación del tercer parcial",
+    "crumbs": [
+      "Inicio",
+      "Parcial 3 · Aplicaciones"
+    ]
+  },
+  {
+    "objectID": "parcial-3.html#bibliografía",
+    "href": "parcial-3.html#bibliografía",
+    "title": "Parcial 3 — Aplicaciones de la integración",
+    "section": "Bibliografía",
+    "text": "Bibliografía\nStewart, Clegg y Watson. Cálculo de una variable. Trascendentes tempranas.\nSecciones 6.1–6.5 y 8.1–8.3.",
+    "crumbs": [
+      "Inicio",
+      "Parcial 3 · Aplicaciones"
+    ]
+  },
+  {
+    "objectID": "evaluacion.html",
+    "href": "evaluacion.html",
+    "title": "Criterios de Evaluación",
+    "section": "",
+    "text": "La calificación final es el promedio de los tres parciales."
+  },
+  {
+    "objectID": "evaluacion.html#go-nuts-with-calculus",
+    "href": "evaluacion.html#go-nuts-with-calculus",
+    "title": "Criterios de Evaluación",
+    "section": "Go Nuts with Calculus!",
+    "text": "Go Nuts with Calculus!\nOpcional\n¿Hay algo del curso que te haya causado curiosidad? ¡Explóralo!\n\nConstruye una visualización en GeoGebra.\nExplora una idea de un video de 3Blue1Brown.\nPrograma una simulación.\nInventa un cuento matemático.\nInvestiga una aplicación del cálculo en ingeniería.\nEncuentra otra manera de resolver un problema.\n\nPuedes utilizar libros, papel, código, IA o cualquier herramienta que te ayude a explorar.\nSi descubres algo interesante, compártelo en clase.\nEstas exploraciones son voluntarias y pueden acreditar uno de los tres sellos del parcial."
+  }
+]
